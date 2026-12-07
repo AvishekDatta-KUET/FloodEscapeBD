@@ -1,0 +1,15 @@
+{
+  "project": "FloodEscape BD",
+  "scenario": "Rural Riverine Village",
+  "commander": "Commander",
+  "generated": "02 Oct 2026, 04:47",
+  "mission_finished": true,
+  "tick": 88,
+  "water_level_m": 4.02,
+  "score": 941,
+  "grade": "A",
+  "population": {"total": 574, "in_shelters": 433, "safe_on_high_ground": 141, "still_in_danger": 0},
+  "risk_formula": {"infix": "4*W + 0.02*P + 0.2*V + 0.1*D", "postfix": "4 W * 0.02 P * + 0.2 V * + 0.1 D * + ", "prefix": "+ + + * 4 W * 0.02 P * 0.2 V * 0.1 D "},
+  "dsa_operations": {"bfs": 0, "dfs": 33710, "dijkstra": 32902, "heap": 278452, "sort_compare_swap": 2172, "bst": 1903, "bit": 2021, "expression": 566130, "topological": 27, "total": 917317},
+  "files": ["flood_map.svg", "timeline.csv", "events.csv", "shelters.csv", "priority_queue.csv", "leaderboard.csv", "summary.json", "report.txt"]
+}

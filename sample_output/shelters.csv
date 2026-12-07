@@ -1,0 +1,5 @@
+shelter,x,y,capacity,inside,arriving,free,status
+A4000,9,1,176,176,0,0,FULL
+A4001,25,2,173,6,4,163,OPEN
+A4002,28,7,206,86,0,120,OPEN
+A4003,14,12,196,161,0,35,OPEN

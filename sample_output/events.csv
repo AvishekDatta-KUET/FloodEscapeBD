@@ -1,0 +1,17 @@
+tick,event
+0,Scenario loaded: Rural Riverine Village
+1,FLOOD WARNING broadcast - operation plan scheduled (topological order)
+2,Operation started: Open shelters
+2,Operation started: Prepare rescue boats
+3,Operation started: Clear safe corridors
+3,Operation started: Rescue isolated groups
+4,Operation started: Evacuate hospitals
+4,Operation started: Evacuate schools
+5,Operation started: Evacuate households
+6,Operation started: Distribute relief
+18,"EVENT road washed out at (20,3)"
+39,EVENT shelter A4001 declared FULL (12 ticks)
+44,EVENT shelter A4001 closed for inspection (15 ticks)
+55,EVENT heavy rainfall: water rising faster for 6 ticks
+58,Shelter A4000 is full - routes recalculated
+88,Flood peak reached: all evacuees are safe in shelters

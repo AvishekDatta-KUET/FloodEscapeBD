@@ -1,0 +1,27 @@
+# Compiled binaries and object files
+/bin/
+/obj/
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Code::Blocks generated files
+*.depend
+*.layout
+*.workspace
+
+# Runtime-generated reports and local leaderboard
+/flood_output/
+/floodescape_scores.txt
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini

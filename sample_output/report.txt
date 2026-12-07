@@ -1,0 +1,33 @@
+FloodEscape BD - mission report
+===============================
+Scenario : Rural Riverine Village
+Commander: Commander
+Generated: 02 Oct 2026, 04:47
+Risk formula: 4*W + 0.02*P + 0.2*V + 0.1*D
+
++-----------------------------------------------------------------------+
+| MISSION REPORT - Rural Riverine Village                              |
+| Commander Commander   finished at tick 88   water 4.02 m             |
+| GRADE A     SCORE 941 / 1000     leaderboard rank #1                 |
+| Population 574 | in shelters 433 | safe on high ground 141 | still in danger 0|
+| Sandbag teams used 0/5 | boats 2 | DSA operations 917317             |
++-----------------------------------------------------------------------+
+
+EVENT LOG
+---------
+[t000] Scenario loaded: Rural Riverine Village
+[t001] FLOOD WARNING broadcast - operation plan scheduled (topological order)
+[t002] Operation started: Open shelters
+[t002] Operation started: Prepare rescue boats
+[t003] Operation started: Clear safe corridors
+[t003] Operation started: Rescue isolated groups
+[t004] Operation started: Evacuate hospitals
+[t004] Operation started: Evacuate schools
+[t005] Operation started: Evacuate households
+[t006] Operation started: Distribute relief
+[t018] EVENT road washed out at (20,3)
+[t039] EVENT shelter A4001 declared FULL (12 ticks)
+[t044] EVENT shelter A4001 closed for inspection (15 ticks)
+[t055] EVENT heavy rainfall: water rising faster for 6 ticks
+[t058] Shelter A4000 is full - routes recalculated
+[t088] Flood peak reached: all evacuees are safe in shelters
